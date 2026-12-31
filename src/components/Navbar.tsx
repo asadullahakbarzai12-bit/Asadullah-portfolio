@@ -45,7 +45,7 @@ export function Navbar() {
             <img src={`${import.meta.env.BASE_URL}lo.png`} alt="Asadullah Akbarzai logo" className="w-full h-full object-contain" width="56" height="40" decoding="async" />
           </span>
           <span className="font-bold text-slate-900 dark:text-white text-sm hidden sm:block">
-            Asadullah Akbarzai
+            Asadullah
           </span>
         </button>
 
