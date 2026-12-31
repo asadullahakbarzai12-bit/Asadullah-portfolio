@@ -11,7 +11,7 @@ export const personalInfo = {
   phone: '+93 779 741 645',
   location: 'Khost, Afghanistan',
   photoUrl: `${import.meta.env.BASE_URL}asad.jpg`,
-  cvUrl: `${import.meta.env.BASE_URL}cv/Asadullah_Akbarzai_CV.pdf`,
+  websiteUrl: 'https://asadullah-portfolio-1xok.netlify.app/',
 };
 
 /* ============================================================
@@ -99,8 +99,8 @@ export const projects = [
     description: 'A modern digital platform designed to bring essential services, information, and community connections together in one accessible experience.',
     technologies: ['Web Platform', 'Responsive Design', 'Community'],
     image: 'https://images.pexels.com/photos/17572608/pexels-photo-17572608.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
-    liveUrl: '#',
-    githubUrl: '#',
+    liveUrl: '',
+    githubUrl: '',
     category: 'Community',
     projectInfo: 'Digital community platform',
   },
@@ -109,8 +109,8 @@ export const projects = [
     description: 'A community-focused web application created to help people connect, discover opportunities, and share useful resources.',
     technologies: ['Web Application', 'Community', 'Responsive UI'],
     image: 'https://images.pexels.com/photos/33043927/pexels-photo-33043927.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
-    liveUrl: '#',
-    githubUrl: '#',
+    liveUrl: '',
+    githubUrl: '',
     category: 'Community',
     projectInfo: 'Connection and resources platform',
   },
@@ -119,8 +119,8 @@ export const projects = [
     description: 'An education-focused study companion concept that helps students organize learning and interact with AI-powered study tools.',
     technologies: ['AI Study Tool', 'Education', 'Web Application'],
     image: 'https://images.pexels.com/photos/39190802/pexels-photo-39190802.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
-    liveUrl: '#',
-    githubUrl: '#',
+    liveUrl: '',
+    githubUrl: '',
     category: 'Education',
     projectInfo: 'AI-powered learning companion',
   },
@@ -129,8 +129,8 @@ export const projects = [
     description: 'A collaborative university final-semester web application project developed by a five-member team at Shaikh Zayed University.',
     technologies: ['Web Application', 'University Project', 'Team of 5'],
     image: 'https://images.pexels.com/photos/16420473/pexels-photo-16420473.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
-    liveUrl: '#',
-    githubUrl: '#',
+    liveUrl: '',
+    githubUrl: '',
     category: 'Web Applications',
     projectInfo: 'Final-Semester Project · Shaikh Zayed University · Team: 5 Members',
   },
@@ -158,10 +158,9 @@ export const education = [
 
 /* ============================================================
  * EDIT SOCIAL MEDIA LINKS HERE
- * Replace '#' with your real profile URLs
  * ============================================================ */
 export const socialLinks = [
-  { name: 'GitHub', url: 'https://github.com/asadullahakbarz12-bit', icon: 'Github' },
+  { name: 'GitHub', url: 'https://github.com/asadullahakbarzai12-bit', icon: 'Github' },
   { name: 'Instagram', url: 'https://www.instagram.com/asadullah.akbarzai', icon: 'Instagram' },
   { name: 'Facebook', url: 'https://www.facebook.com/share/1FBV8XGfmZ/', icon: 'Facebook' },
   { name: 'LinkedIn', url: 'https://www.linkedin.com/in/asadullah-akbarzai-a43b8237a', icon: 'Linkedin' },

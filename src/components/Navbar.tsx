@@ -41,8 +41,8 @@ export function Navbar() {
     >
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
         <button onClick={() => scrollTo('Home')} className="flex items-center gap-2 group">
-          <span className="w-14 h-10 overflow-hidden rounded-lg border border-accent-300/40 bg-[#050b14] shadow-sm shadow-accent-500/30 group-hover:scale-105 transition-transform">
-            <img src={`${import.meta.env.BASE_URL}lo.png`} alt="Asadullah Akbarzai logo" className="w-full h-full object-contain" width="56" height="40" decoding="async" />
+          <span className="w-10 h-10 overflow-hidden rounded-lg border border-accent-300/40 bg-[#050b14] shadow-sm shadow-accent-500/30 group-hover:scale-105 transition-transform">
+            <img src={`${import.meta.env.BASE_URL}logo.svg`} alt="Asadullah Akbarzai logo" className="w-full h-full object-cover" width="40" height="40" decoding="async" />
           </span>
           <span className="font-bold text-slate-900 dark:text-white text-sm hidden sm:block">
             Asadullah

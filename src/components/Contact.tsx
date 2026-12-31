@@ -38,6 +38,11 @@ export function Contact() {
       return;
     }
 
+    if (!supabase) {
+      setErrorMessage('The contact form is not available right now. Please email me directly.');
+      return;
+    }
+
     setLoading(true);
     try {
       const { error } = await supabase.from('contact_messages').insert({

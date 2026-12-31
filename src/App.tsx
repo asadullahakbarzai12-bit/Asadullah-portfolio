@@ -16,6 +16,12 @@ export default function App() {
   const [route, setRoute] = useState<string>(window.location.hash.slice(1));
 
   useEffect(() => {
+    if (route === 'cv') {
+      window.scrollTo({ top: 0, behavior: 'auto' });
+    }
+  }, [route]);
+
+  useEffect(() => {
     const onHashChange = () => setRoute(window.location.hash.slice(1));
     window.addEventListener('hashchange', onHashChange);
     return () => window.removeEventListener('hashchange', onHashChange);

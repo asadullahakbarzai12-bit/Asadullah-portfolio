@@ -101,7 +101,7 @@ export function Hero() {
                 decoding="async"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950/55 via-transparent to-white/10" />
-              <div className="absolute bottom-0 left-0 right-0 p-5">
+              <div className="absolute bottom-0 left-0 right-0 p-5 text-right">
                 <p className="text-xs uppercase tracking-[0.2em] text-accent-300 font-semibold">Build · Code · Innovate</p>
               </div>
             </div>

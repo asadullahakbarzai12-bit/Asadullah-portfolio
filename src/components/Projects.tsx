@@ -93,9 +93,9 @@ export function Projects() {
                     </span>
                   ))}
                 </div>
-                {(project.liveUrl !== '#' || project.githubUrl !== '#') && (
+                {(project.liveUrl || project.githubUrl) ? (
                   <div className="flex gap-3">
-                    {project.liveUrl !== '#' && (
+                    {project.liveUrl && (
                       <a
                         href={project.liveUrl}
                         target="_blank"
@@ -106,7 +106,7 @@ export function Projects() {
                         Live Demo
                       </a>
                     )}
-                    {project.githubUrl !== '#' && (
+                    {project.githubUrl && (
                       <a
                         href={project.githubUrl}
                         target="_blank"
@@ -118,6 +118,13 @@ export function Projects() {
                       </a>
                     )}
                   </div>
+                ) : (
+                  <a
+                    href="#contact"
+                    className="inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg border border-slate-300 dark:border-white/20 hover:border-accent-500 text-slate-700 dark:text-slate-200 text-xs font-semibold transition-colors"
+                  >
+                    Ask about this project
+                  </a>
                 )}
               </div>
             </div>

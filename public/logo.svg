@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Asadullah Akbarzai logo">
+  <defs>
+    <linearGradient id="a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".55" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="orbit" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="24" fill="#050b14"/>
+  <path d="M64 18 L102 102 H84 L64 55 L44 102 H26 Z" fill="url(#a)"/>
+  <path d="M14 82 C42 58 88 42 116 40 C92 66 48 84 14 82 Z" fill="url(#orbit)" opacity=".95"/>
+  <text x="64" y="96" text-anchor="middle" font-family="monospace" font-size="17" font-weight="700" fill="#22d3ee">&lt;/&gt;</text>
+</svg>

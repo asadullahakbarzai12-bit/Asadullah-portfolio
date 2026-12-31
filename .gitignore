@@ -21,3 +21,8 @@ dist-ssr
 *.sln
 *.sw?
 .env
+
+# Local AI/tooling workspace
+.bolt/
+.env.*
+!.env.example
